@@ -1,0 +1,86 @@
+:root { --mint: #65efda; --line: #233541; --ink: #07131c; }
+.ev-brand { display:inline-flex; align-items:center; gap:10px; font:800 25px/1 'Outfit',Arial,sans-serif; color:#f6fbff; letter-spacing:-.045em }
+.ev-brand svg { color:var(--mint); width:1.32em; height:1.2em }
+.ev-intro,.ev-home { background:#071119; color:#f4f8fc; font-family:'Outfit','Segoe UI',Arial,sans-serif; min-height:100dvh }
+.ev-intro { display:grid; place-items:center; background:radial-gradient(ellipse at center,#0c2931,#061019 55%) }
+.ev-intro .ev-brand { font-size:clamp(44px,7vw,84px); gap:.28em; animation:ev-reveal 1.65s both }
+.ev-intro svg { animation:ev-mark .78s cubic-bezier(.2,.8,.2,1) both }
+.ev-intro button { position:absolute; right:6%; bottom:6%; color:#a8bbc5; font-size:14px; padding:10px }
+@keyframes ev-reveal {
+  0% { opacity:0; transform:translateY(10px) scale(.93) }
+  36%,78% { opacity:1; transform:none }
+  100% { opacity:0; transform:scale(1.035) }
+}
+@keyframes ev-mark {
+  from { clip-path:inset(0 100% 0 0); transform:translateX(-20px) }
+  to { clip-path:inset(0); transform:none; filter:drop-shadow(0 0 12px #49eedd55) }
+}
+.ev-home { background:radial-gradient(ellipse at 78% 25%,#10303c80,transparent 45%),#071119 }
+.ev-wrap { width:min(88%,1230px); margin:auto }
+.ev-nav { display:flex; align-items:center; gap:32px; min-height:85px; border-bottom:1px solid var(--line); font-size:15px; font-weight:500 }
+.ev-nav .ev-brand { margin-right:auto }
+.ev-nav a { color:#b8c9d4 }
+.ev-outline-btn { border:1px solid #54717d; padding:10px 17px; border-radius:9px }
+.ev-home :is(a,button):hover { color:var(--mint) }
+.ev-home :focus-visible { outline:2px solid var(--mint); outline-offset:4px }
+.ev-hero { display:grid; align-items:center; grid-template-columns:1fr 1fr; gap:5%; padding:clamp(45px,6vw,92px) 0 }
+.ev-kicker,.ev-result span { font:500 11px/1.6 'JetBrains Mono',monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--mint) }
+.ev-kicker { display:flex; align-items:center; gap:12px }
+.ev-kicker:before { content:""; width:25px; height:2px; background:currentColor }
+.ev-hero h1 { font-size:clamp(44px,5.65vw,82px); letter-spacing:-.06em; line-height:1.035; font-weight:700; margin:24px 0 }
+.ev-hero em { color:var(--mint); font-style:normal }
+.ev-lead,.ev-columns p,.ev-result p { color:#b5c6d1; line-height:1.65 }
+.ev-lead { max-width:490px; font-size:clamp(16px,1.38vw,20px) }
+.ev-actions,.ev-actions>* { display:flex; align-items:center; gap:10px; font-weight:600 }
+.ev-actions { margin-top:32px; gap:27px }
+.ev-actions button,.ev-dialog form button[type=submit] { color:#041b21; background:var(--mint); border-radius:10px; padding:15px 24px }
+.ev-actions button:hover,.ev-dialog form button[type=submit]:hover { background:white; color:#041b21 }
+.ev-example { position:relative; background:linear-gradient(155deg,#122c39,#0a1823 80%); border:1px solid #294350; border-radius:24px; padding:24px 28px }
+.ev-switch { display:flex; justify-content:center; gap:5px }
+.ev-switch button { color:#a8c0ca; font-size:14px; padding:8px 18px; border-radius:8px; border:1px solid transparent }
+.ev-switch [aria-pressed=true] { color:var(--mint); background:#16393f; border-color:#296061 }
+.ev-car { width:100%; display:block }
+.ev-result { border-top:1px solid #2b4350; padding-top:20px }
+.ev-result div { display:flex; align-items:center; gap:16px }
+.ev-result strong { color:var(--mint); font:600 15px 'JetBrains Mono',monospace }
+.ev-result span { color:#99afbe; font-size:10px }
+.ev-result h2,.ev-columns h3 { font-size:21px; font-weight:600; margin:8px 0 5px; letter-spacing:-.02em }
+.ev-result p,.ev-columns p { font-size:15px }
+.ev-result p { min-height:3.3em }
+.ev-guide { border-block:1px solid var(--line); padding:46px 0 54px }
+.ev-guide h2 { font-size:32px; letter-spacing:-.035em; font-weight:600 }
+.ev-columns { display:grid; grid-template-columns:repeat(3,1fr); gap:6%; margin-top:30px }
+.ev-columns svg { color:var(--mint); margin-bottom:15px }
+.ev-home footer { color:#91a6b4; font-size:14px; padding:25px 0 40px }
+.ev-dialog { margin:auto; padding:40px; color:white; border-radius:22px; background:#0e202c; border:1px solid #365363; width:min(92%,455px); max-height:92dvh }
+.ev-dialog::backdrop { background:#020a12ce; backdrop-filter:blur(9px) }
+.ev-home:has(dialog[open]) { height:100dvh; overflow:hidden }
+.ev-workspace { background:#08131d; font-family:'Outfit','Segoe UI',Arial,sans-serif }
+.ev-workspace .glass-panel { background:#0d1b28; box-shadow:none; border-color:#213443 }
+.ev-workspace nav button,.ev-workspace header span { text-transform:none; letter-spacing:0; font:500 15px 'Outfit','Segoe UI',Arial,sans-serif; filter:none; box-shadow:none }
+.ev-workspace nav button.bg-glowCyan,.ev-workspace nav button.bg-glowCyan>div { background:var(--mint) }
+.ev-workspace .text-glowCyan { color:var(--mint) }
+.ev-workspace .text-gray-500,.ev-workspace .text-gray-600 { color:#95aabd }
+.ev-workspace .animate-ping,.ev-workspace .animate-pulse { animation:none }
+@media(max-width:940px) {
+  .ev-wrap { width:min(90%,650px) }
+  .ev-hero,.ev-columns { grid-template-columns:1fr; gap:32px }
+  .ev-hero h1 { font-size:clamp(44px,9vw,68px) }
+  .ev-nav { min-height:72px; gap:16px; font-size:14px }
+  .ev-nav a { display:none }
+  .ev-brand { font-size:21px }
+  .ev-outline-btn { padding:8px 11px }
+  .ev-actions { margin-top:24px; gap:20px; font-size:14px }
+  .ev-actions button { padding:13px 16px }
+  .ev-example { padding:18px }
+  .ev-switch button { font-size:13px; padding:7px 11px }
+  .ev-dialog { padding:32px 23px }
+  .ev-kicker { font-size:10px }
+}
+@media(max-width:360px) {
+  .ev-nav .ev-outline-btn { display:none }
+  .ev-actions { flex-wrap:wrap }
+}
+@media(prefers-reduced-motion:reduce) {
+  .ev-intro * { animation:none }
+}

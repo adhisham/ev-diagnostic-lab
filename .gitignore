@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.env
+.venv/
+env.bak/
+venv.bak/
+
+# Node/React
+node_modules/
+dist/
+build/
+.npm
+
+# Vector Database / Large Data
+# embeddings/
+# faiss_index/
+# data/
+# *.pdf
+
+# Logs & Dev Tools
+*.log
+.vscode/
+.idea/
+.DS_Store
+
+# Secrets (Make sure to exclude .env if you have one)
+.env
+config_local.py
+
+.vercel
+
+accounts.sqlite3*
+
+# Private inputs and local deployment metadata
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.pem
+data/*.pdf
+chatgpt-site/.openai/hosting.json
+chatgpt-site/public/assets/

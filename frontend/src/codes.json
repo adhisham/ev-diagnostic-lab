@@ -1,0 +1,146 @@
+[
+  {
+    "id": "BMS_001",
+    "prefix": "BMS",
+    "system": "Battery Management",
+    "severity": "critical",
+    "title": "Cell Capacity Mismatch",
+    "cause": "BMS_001 triggers when the cell capacity mismatch exceeds the allowable threshold, indicating one or more cells have degraded significantly compared to the rest of the pack.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "BMS_002",
+    "prefix": "BMS",
+    "system": "Battery Management",
+    "severity": "warning",
+    "title": "BMS Isolation Fault",
+    "cause": "BMS_002 indicates an isolation fault often caused by coolant leaks inside the battery pack or damaged HV harness insulation.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "CHG_001",
+    "prefix": "CHG",
+    "system": "Charging",
+    "severity": "warning",
+    "title": "OBC Over-Temperature — Derating AC Charge Power",
+    "cause": "CHG_001 triggers when the On-Board Charger (OBC) internal temperature exceeds safe operating limits, leading to a reduction in charging power.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "CHG_002",
+    "prefix": "CHG",
+    "system": "Charging",
+    "severity": "warning",
+    "title": "Pilot Signal Fault — AC Charging Session Aborted",
+    "cause": "CHG_002 occurs when the Control Pilot (CP) signal from the EVSE is lost or out of spec, causing the OBC to abort the AC charging session.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "MOT_001",
+    "prefix": "MOT",
+    "system": "Motor",
+    "severity": "warning",
+    "title": "Motor Position Sensor Circuit Range/Performance",
+    "cause": "MOT_001 indicates the resolver or position sensor signal is outside the expected range, due to electrical noise, poor connection, or sensor failure.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "MOT_002",
+    "prefix": "MOT",
+    "system": "Motor",
+    "severity": "critical",
+    "title": "Motor Stator Over-Temperature — Limiting Torque",
+    "cause": "MOT_002 triggers when the motor stator temperature exceeds the safe threshold, causing the VCU to derate torque output to prevent permanent demagnetization.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "CAN_001",
+    "prefix": "CAN",
+    "system": "Communications",
+    "severity": "critical",
+    "title": "Lost Communication with Vehicle Control Unit (VCU)",
+    "cause": "CAN_001 occurs when a node on the CAN bus fails to receive expected messages from the VCU within the timeout period.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "CAN_002",
+    "prefix": "CAN",
+    "system": "Communications",
+    "severity": "warning",
+    "title": "CAN Bus Off Error — Multiple Nodes Failing",
+    "cause": "CAN_002 indicates a severe physical layer fault on the CAN bus, causing nodes to go into a Bus-Off state to prevent network disruption.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "SAF_001",
+    "prefix": "SAF",
+    "system": "Safety",
+    "severity": "critical",
+    "title": "Crash Sensor Triggered — High Voltage Cutoff Activated",
+    "cause": "SAF_001 is logged when the airbag control module detects a significant impact and commands the BMS to immediately open the HV contactors.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "SAF_002",
+    "prefix": "SAF",
+    "system": "Safety",
+    "severity": "critical",
+    "title": "High Voltage Isolation Fault — Immediate Service Required",
+    "cause": "SAF_002 is a critical safety fault indicating a breakdown in electrical insulation between the high voltage system and the vehicle chassis.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "INV_001",
+    "prefix": "INV",
+    "system": "Inverter",
+    "severity": "critical",
+    "title": "Inverter Phase Overcurrent",
+    "cause": "INV_001 triggers when the current sensor on one of the motor phases detects a current spike beyond the maximum rating of the IGBT modules.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  },
+  {
+    "id": "INV_002",
+    "prefix": "INV",
+    "system": "Inverter",
+    "severity": "warning",
+    "title": "Inverter Cooling Flow Rate Low — Temperature Rising",
+    "cause": "INV_002 occurs when the flow sensor in the inverter cooling loop detects insufficient coolant flow, which will quickly lead to inverter over-temperature.",
+    "steps": [
+      "Record the displayed code and any related simulator alerts.",
+      "For an actual vehicle, confirm the code in its service documentation with a qualified EV technician."
+    ]
+  }
+]
