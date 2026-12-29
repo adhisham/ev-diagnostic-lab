@@ -1,12 +1,16 @@
 # EV.AI · Electric vehicle diagnostic lab
 
+### [Open the EV.AI web app](https://ev-ai-diagnostics-lab.nimblepond26.chatgpt.site/)
+
+Explore the battery, charging and motor examples without an account. Select **Open dashboard** and sign in with ChatGPT to look up codes and save your results.
+
 EV.AI helps EV owners, students and technicians understand a fault code before a service visit. Enter a code from a scanner, compare possible causes with the symptoms you observed, and save the result for a technician.
 
 **9,533 generic OBD-II entries** · **12 simulated EV faults** · **No API key required for local lookup**
 
 [Quick start](#quick-start) · [Guided example](#guided-example) · [How it works](docs/how-it-works.md) · [ChatGPT Sites edition](chatgpt-site/README.md)
 
-![EV.AI homepage showing a battery fault on an illustrated electric car](docs/images/home.png)
+[![EV.AI homepage showing a battery fault on an illustrated electric car](docs/images/home.png)](https://ev-ai-diagnostics-lab.nimblepond26.chatgpt.site/)
 
 > EV.AI is a training and reference tool. It has no connection to a vehicle. The telemetry is simulated, and a code alone cannot establish which part has failed.
 
@@ -78,7 +82,7 @@ Search **Knowledge Base** by code or keyword, then select a result to open it in
 | History | SQLite by default | D1, scoped to each visitor |
 | Lookup | Bundled catalogs, optional searchable PDF, optional Gemini or Ollama | Bundled catalogs and simulator examples |
 
-The two editions have separate accounts and history. The public source includes a template for a new Site. It grants no access to an existing private deployment.
+The two editions have separate accounts and history. Use the live web app above or follow the setup guide to run your own copy.
 
 ## Development
 
